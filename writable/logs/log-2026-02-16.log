@@ -1,0 +1,60 @@
+CRITICAL - 2026-02-16 11:37:36 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "aboutus.php"
+[Method: GET, Route: home/aboutus]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('aboutus.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('aboutus', [], true)
+ 3 APPPATH\Controllers\Home.php(13): view('aboutus')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->aboutus()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 11:42:41 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "aboutus.php"
+[Method: GET, Route: home/aboutus]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('aboutus.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('aboutus', [], true)
+ 3 APPPATH\Controllers\Home.php(13): view('aboutus')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->aboutus()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 12:15:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "user/registration.php"
+[Method: GET, Route: user/registration]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('user/registration.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('user/registration', [], true)
+ 3 APPPATH\Controllers\User.php(18): view('user/registration')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\User->registration()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 12:15:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "user/registration.php"
+[Method: GET, Route: user/registration]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('user/registration.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('user/registration', [], true)
+ 3 APPPATH\Controllers\User.php(18): view('user/registration')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\User->registration()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 12:15:45 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "user/registration.php"
+[Method: GET, Route: user/registration]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('user/registration.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('user/registration', [], true)
+ 3 APPPATH\Controllers\User.php(18): view('user/registration')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\User->registration()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
