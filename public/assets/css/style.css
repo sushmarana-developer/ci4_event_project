@@ -5,7 +5,5 @@ body{background:#f5f4f4;}
 .heading{background: #e9dddd; padding: 6PX; text-align: center;margin-bottom: 22px;}
 .heading h3{font-size: 25px;line-height: 30px;}
 .event_section{padding: 40px 40px;}
-.reg-form{border: 1px solid #bfa6a6;
-    padding: 13px;
-    box-shadow: -3px 5px 17px #ccc;
-    background: #fff;}
+.reg-form{border: 1px solid #bfa6a6; padding: 13px;box-shadow: -3px 5px 17px #ccc;background: #fff;}
+.error{color:#cd1911}
